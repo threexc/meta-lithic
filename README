@@ -1,0 +1,29 @@
+# meta-lithic
+
+A bedrock layer for tgamblin's boardfarm.
+
+Please see the corresponding sections below for details.
+
+Dependencies
+============
+
+This layer depends on:
+
+* URI: https://github.com/openembedded/openembedded-core
+  * branch: master
+  * revision: HEAD
+* URI: https://github.com/openembedded/bitbake
+  * branch: master
+  * revision: HEAD
+
+Contributing
+=======
+
+Submit patches via GitHub pull requests, Use GitHub issues to report problems or to send comments.
+
+Maintainer: Trevor Gamblin <tgamblin@ecocode.ca>
+
+Adding the meta-lithic layer to your build
+=================================================
+
+Run `bitbake-layers add-layer /path/to/meta-lithic`
